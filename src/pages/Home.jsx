@@ -134,10 +134,10 @@ export default function Home() {
           <Reveal delay={80}>
             <div className="tech-grid">
               {TECHS.map(t => (
-                <Link key={t.slug} to={`/teknologi/${t.slug}`} className="tl" aria-label={`Læs om ${t.name}`}>
+                <div key={t.slug} className="tl">
                   <img src={t.icon} alt={t.name} style={t.invert ? { filter: 'invert(.8)' } : {}} />
                   <span className="tl-name">{t.name}</span>
-                </Link>
+                </div>
               ))}
             </div>
           </Reveal>

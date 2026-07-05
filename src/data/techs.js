@@ -1,5 +1,5 @@
-// Data til teknologi-undersiderne (/teknologi/:slug).
-// Indhold skrevet + faktatjekket via workflow. Rækkefølgen matcher techstack-grid'et på forsiden.
+// Data til techstack-grid'et på forsiden.
+// Rækkefølgen matcher visningen i tech-sektionen på forsiden.
 
 const CDN = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons'
 
@@ -227,5 +227,3 @@ export const TECHS = [
     funFact: 'DataGrip hed oprindeligt "0xDBE" - et nørdet ordspil på hexadecimal, den talform computere selv bruger.',
   },
 ]
-
-export const TECH_BY_SLUG = Object.fromEntries(TECHS.map(t => [t.slug, t]))
