@@ -2,24 +2,9 @@ import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import FloatingPaths from '../components/FloatingPaths'
 import Reveal from '../components/Reveal'
+import { TECHS } from '../data/techs'
 
 const CDN = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons'
-
-const LOGOS = [
-  { src: `${CDN}/javascript/javascript-original.svg`,       name: 'JavaScript' },
-  { src: `${CDN}/typescript/typescript-original.svg`,       name: 'TypeScript' },
-  { src: `${CDN}/react/react-original.svg`,                 name: 'React' },
-  { src: `${CDN}/csharp/csharp-original.svg`,               name: 'C#' },
-  { src: `${CDN}/c/c-original.svg`,                         name: 'C' },
-  { src: `${CDN}/html5/html5-original.svg`,                 name: 'HTML' },
-  { src: `${CDN}/css3/css3-original.svg`,                   name: 'CSS' },
-  { src: `${CDN}/azuresqldatabase/azuresqldatabase-original.svg`, name: 'SQL' },
-  { src: `${CDN}/docker/docker-original.svg`,               name: 'Docker' },
-  { src: `${CDN}/git/git-original.svg`,                     name: 'Git' },
-  { src: `${CDN}/supabase/supabase-original.svg`,           name: 'Supabase' },
-  { src: `${CDN}/vercel/vercel-original.svg`,               name: 'Vercel', invert: true },
-  { src: `${CDN}/datagrip/datagrip-original.svg`,           name: 'DataGrip' },
-]
 
 const TABS = {
   frontend: {
@@ -148,11 +133,11 @@ export default function Home() {
           </Reveal>
           <Reveal delay={80}>
             <div className="tech-grid">
-              {LOGOS.map(logo => (
-                <div key={logo.name} className="tl">
-                  <img src={logo.src} alt={logo.name} style={logo.invert ? { filter: 'invert(.8)' } : {}} />
-                  <span className="tl-name">{logo.name}</span>
-                </div>
+              {TECHS.map(t => (
+                <Link key={t.slug} to={`/teknologi/${t.slug}`} className="tl" aria-label={`Læs om ${t.name}`}>
+                  <img src={t.icon} alt={t.name} style={t.invert ? { filter: 'invert(.8)' } : {}} />
+                  <span className="tl-name">{t.name}</span>
+                </Link>
               ))}
             </div>
           </Reveal>

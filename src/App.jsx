@@ -8,6 +8,7 @@ import Home from './pages/Home'
 import Portfolio from './pages/Portfolio'
 import Contact from './pages/Contact'
 import Privacy from './pages/Privacy'
+import TechDetail from './pages/TechDetail'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -27,6 +28,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/teknologi/:slug" element={<TechDetail />} />
         <Route path="/kontakt" element={<Contact />} />
         <Route path="/privatypolitik" element={<Privacy />} />
       </Routes>
