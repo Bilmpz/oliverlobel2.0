@@ -28,7 +28,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/kontakt" element={<Contact />} />
-        <Route path="/privatypolitik" element={<Privacy />} />
+        <Route path="/privatpolitik" element={<Privacy />} />
         {/* Gamle /teknologi/* undersider er fjernet - send ukendte stier til forsiden */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

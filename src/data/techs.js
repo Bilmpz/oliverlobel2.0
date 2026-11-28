@@ -90,6 +90,23 @@ export const TECHS = [
     funFact: 'C blev opkaldt efter et ældre sprog kaldet "B", som det byggede videre på.',
   },
   {
+    slug: 'java',
+    name: 'Java',
+    icon: `${CDN}/java/java-original.svg`,
+    color: '#f89820',
+    tagline: 'Skriv én gang, kør overalt.',
+    category: 'Programmeringssprog',
+    whatIs: 'Java er et af verdens mest udbredte programmeringssprog. Koden bliver oversat til et mellemformat, som kører på en såkaldt Java Virtual Machine, så det samme program kan køre på Windows, Mac, Linux og Android uden at blive skrevet om. Det er bygget op omkring objekter - små, selvstændige dele af programmet med hver deres ansvar - hvilket gør store systemer nemmere at holde styr på.',
+    keyFacts: [
+      { label: 'Udgivet', value: '1995' },
+      { label: 'Skabt af', value: 'James Gosling (Sun Microsystems)' },
+      { label: 'Type', value: 'Objektorienteret sprog' },
+    ],
+    strengths: ['Kører på alle platforme', 'Struktureret og typesikker kode', 'Kæmpe økosystem af biblioteker', 'Bygget til store systemer'],
+    useCase: 'Jeg bruger Java til objektorienteret programmering, hvor koden skal deles op i klare, genbrugelige dele. Det giver et solidt fundament for at bygge større programmer, der er nemme at udvide og vedligeholde.',
+    funFact: 'Java hed oprindeligt "Oak" efter et egetræ uden for skaberens kontor, men navnet var allerede taget, så det blev i stedet opkaldt efter kaffe.',
+  },
+  {
     slug: 'html',
     name: 'HTML',
     icon: `${CDN}/html5/html5-original.svg`,

@@ -14,6 +14,29 @@ const PROJECTS = [
       { href: 'https://www.linkedin.com/in/oliver-l%C3%B8bel-6a7435369/', label: '↗ LinkedIn', primary: true },
     ],
   },
+   {
+    img: '/pngegg.png',
+    date: '25 Dec. 2026',
+    title: '3. Semester projekt',
+    desc: ' Prototype, der finder årsagen til, at Cendos AI-agenter viderestiller samtaler, grupperer dem og viser dem i et dashboard.',
+    tags: ['Java, Object Oriented Programming'],
+    contain: true,
+    links: [
+      { href: 'https://github.com/Bilmpz/3.Semesterprojekt', label: '↗ GitHub', primary: false },
+    ],
+  },
+   {
+    img: '/VANDDMI.png',
+    date: '24 Nov. 2026',
+    title: 'DMI Vandstand',
+    desc: ' Skriv et postnummer, og se vandstanden ved de fem nærmeste målesteder og havne. Siden viser seneste måling, historik og DMIs prognose for de næste fem døgn, og alt kan hentes som en fil til Excel.',
+    tags: ['C#'],
+    contain: true,
+    links: [
+      { href: 'https://bilmpz.github.io/DMI-Vandstand/', label: '↗ Live', primary: true },
+      { href: 'https://github.com/Bilmpz/DMI-Vandstand', label: '↗ GitHub', primary: false },
+    ],
+  },
   {
     img: '/pngegg.png',
     date: '24 Maj. 2026',
