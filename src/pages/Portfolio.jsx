@@ -25,6 +25,18 @@ const PROJECTS = [
       { href: 'https://github.com/Bilmpz/3.Semesterprojekt', label: '↗ GitHub', primary: false },
     ],
   },
+  {
+    img: '/tilbud.png',
+    date: '07 Dec. 2026',
+    title: 'Dine Tilbud',
+    desc: 'Er du også træt af alle de forskellige tilbud applikationer man kan finde på nettet, så bare brug "dine tilbud" her vælger du selv butikkerne og deres tilbud, hent via goma',
+    tags: ['TypeScript, SQL, API'],
+    contain: true,
+    links: [
+      { href: 'https://dine-tilbud.vercel.app/', label: '↗ Live', primary: true },
+      { href: 'https://github.com/Bilmpz/Dine_Tilbud', label: '↗ GitHub', primary: false },
+    ],
+  },
    {
     img: '/VANDDMI.png',
     date: '24 Nov. 2026',
