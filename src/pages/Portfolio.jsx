@@ -31,7 +31,7 @@ const PROJECTS = [
     title: 'Dine Tilbud',
     desc: 'Er du også træt af alle de forskellige tilbud applikationer man kan finde på nettet, så bare brug "dine tilbud" her vælger du selv butikkerne og deres tilbud, hent via goma',
     tags: ['TypeScript, SQL, API'],
-    contain: true,
+    pos: 'top',
     links: [
       { href: 'https://dine-tilbud.vercel.app/', label: '↗ Live', primary: true },
       { href: 'https://github.com/Bilmpz/Dine_Tilbud', label: '↗ GitHub', primary: false },
@@ -43,7 +43,7 @@ const PROJECTS = [
     title: 'DMI Vandstand',
     desc: ' Skriv et postnummer, og se vandstanden ved de fem nærmeste målesteder og havne. Siden viser seneste måling, historik og DMIs prognose for de næste fem døgn, og alt kan hentes som en fil til Excel.',
     tags: ['C#'],
-    contain: true,
+    pos: 'top',
     links: [
       { href: 'https://bilmpz.github.io/DMI-Vandstand/', label: '↗ Live', primary: true },
       { href: 'https://github.com/Bilmpz/DMI-Vandstand', label: '↗ GitHub', primary: false },
@@ -231,7 +231,7 @@ export function Portfolio() {
                       loading="lazy"
                       style={p.contain
                         ? { objectFit: 'contain', padding: 14, background: 'var(--off)' }
-                        : {}}
+                        : { objectPosition: p.pos || 'center' }}
                     />
                   </div>
 
@@ -244,6 +244,7 @@ export function Portfolio() {
                       textTransform: 'uppercase',
                       letterSpacing: '0.08em',
                       marginBottom: 8,
+                      flex: 'none',
                     }}>
                       {p.date}
                     </p>
