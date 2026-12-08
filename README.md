@@ -2,7 +2,7 @@
 
 Personal portfolio website built with React + Vite.
 
-**Live:** [oliverlobel.com](https://oliverlobel.com)
+**Live:** [oliverlobel.com](https://oliverlobel.dk)
 
 ---
 
