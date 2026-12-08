@@ -111,7 +111,7 @@ export default function Home() {
 
       <div className="band">
         <div className="band-in">
-          {[['AAU','Software Civilingeniør'],['12+','Teknologier'],['10+','Tilfredse kunder'],['2026','Aktivt Developer']].map(([v,k],i) => (
+          {[['AAU','Software Civilingeniør'],['12+','Teknologier'],['2026','Aktivt Developer']].map(([v,k],i) => (
             <Reveal key={k} delay={i*70}>
               <div className="bstat">
                 <div className="bval">{v}</div>
