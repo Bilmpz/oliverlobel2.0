@@ -165,7 +165,7 @@ export default function Contact() {
                 <div className="ic">
                   <div className="ic-ico"></div>
                   <h4>LinkedIn</h4>
-                  <a href="https://www.linkedin.com/in/oliver-l%C3%B8bel-6a7435369/" target="_blank" rel="noopener noreferrer">linkedin.com/in/oliver-løbel</a>
+                  <a href="https://www.linkedin.com/in/oliverlobel/" target="_blank" rel="noopener noreferrer">linkedin.com/in/oliverlobel</a>
                 </div>
                 <div className="ic">
                   <div className="ic-ico"></div>

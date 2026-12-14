@@ -220,7 +220,7 @@ export default function Home() {
             <Reveal delay={100}>
               <div className="cta-deco">
               <a className="cdi" href="mailto:oliver.lobel@yahoo.dk" style={{ display: 'block', textDecoration: 'none', color: 'var(--accent)', fontWeight: 400 }}>oliver.lobel@yahoo.dk</a>
-              <a className="cdi" href="https://www.linkedin.com/in/oliver-l%C3%B8bel-6a7435369/" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textDecoration: 'none', color: 'var(--accent)', fontWeight: 500 }}>Linkedin</a>
+              <a className="cdi" href="https://www.linkedin.com/in/oliverlobel/" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textDecoration: 'none', color: 'var(--accent)', fontWeight: 500 }}>Linkedin</a>
               <a className="cdi" href="https://github.com/Bilmpz" target="_blank" rel="noopener noreferrer" style={{ display: 'block', textDecoration: 'none', color: 'var(--accent)', fontWeight: 500 }}>Github</a>
               </div>
             </Reveal>
